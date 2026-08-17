@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Salary",
+    "amount": 3500,
+    "type": "income",
+    "category": "Salary",
+    "paymentMethod": "Bank Account",
+    "date": "2026-08-01"
+  },
+  {
+    "id": 2,
+    "title": "Grocery Shopping",
+    "amount": 120,
+    "type": "expense",
+    "category": "Shopping",
+    "paymentMethod": "Credit Card",
+    "date": "2026-08-17"
+  },
+  {
+    "id": 3,
+    "title": "Uber Ride",
+    "amount": 25,
+    "type": "expense",
+    "category": "Transportation",
+    "paymentMethod": "Credit Card",
+    "date": "2026-08-16"
+  },
+  {
+    "id": 4,
+    "title": "Netflix",
+    "amount": 15,
+    "type": "expense",
+    "category": "Entertainment",
+    "paymentMethod": "Credit Card",
+    "date": "2026-08-15"
+  },
+  {
+    "id": 5,
+    "title": "Electricity Bill",
+    "amount": 180,
+    "type": "expense",
+    "category": "Bills & Utilities",
+    "paymentMethod": "Bank Account",
+    "date": "2026-08-14"
+  },
+  {
+    "id": 6,
+    "title": "Freelance Project",
+    "amount": 750,
+    "type": "income",
+    "category": "Freelance",
+    "paymentMethod": "Bank Account",
+    "date": "2026-08-12"
+  },
+  {
+    "id": 7,
+    "title": "Restaurant",
+    "amount": 65,
+    "type": "expense",
+    "category": "Food",
+    "paymentMethod": "E-Wallet",
+    "date": "2026-08-11"
+  }
+]
